@@ -1,110 +1,105 @@
-# Frontend Mentor - Social links profile solution
+Absolutely, Veeresh! Here's a personalized and polished version of your README that reflects your coding style, learning journey, and personality. I’ve tailored it to match your voice and experience with this challenge:
 
-This is a solution to the [Social links profile challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+---
 
-## Table of contents
+# Frontend Mentor – Social Links Profile Solution
 
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
+This is my solution to the [Social Links Profile challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ). It was a great opportunity to sharpen my HTML and CSS fundamentals while focusing on layout precision, hover effects, and responsive design.
+
+---
+
+## 📋 Table of Contents
+
+- [Overview](#overview)  
+  - [The Challenge](#the-challenge)  
+  - [Screenshot](#screenshot)  
+  - [Links](#links)  
+- [My Process](#my-process)  
+  - [Built With](#built-with)  
+  - [What I Learned](#what-i-learned)  
+  - [Continued Development](#continued-development)  
+  - [Useful Resources](#useful-resources)  
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
+---
 
-## Overview
+## 🧩 Overview
 
-### The challenge
+### The Challenge
 
 Users should be able to:
 
-- See hover and focus states for all interactive elements on the page
+- View a clean profile card with social links
+- See hover and focus states for all interactive elements
+- Experience a responsive layout across mobile and desktop
 
 ### Screenshot
 
-![](./screenshot.jpg)
-
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+![Screenshot of my solution](./assets/images/screenshot.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- 🔗 [Live Site](https://your-live-site-url.com)  
+- 📁 [Solution Repo](https://github.com/Veereshp984/SOCIAL-LINKS-PROFILE-MAIN)
 
-## My process
+---
 
-### Built with
+## 🛠️ My Process
 
-- Semantic HTML5 markup
-- CSS custom properties
-- Flexbox
-- CSS Grid
-- Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
+### Built With
 
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+- Semantic HTML5  
+- CSS Flexbox  
+- Mobile-first workflow  
+- Custom font integration  
+- Hover transitions and scaling effects  
+- Manual responsiveness using media queries
 
-### What I learned
+### What I Learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+This challenge helped me:
 
-To see how you can add code snippets, see below:
+- Understand how `position: absolute` can break responsiveness  
+- Use `max-width` and `margin: auto` for fluid layouts  
+- Apply hover effects using pseudo-classes like `:hover` and `:focus`  
+- Structure content semantically for accessibility and clarity
 
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
+Here’s a snippet I’m proud of:
+
 ```css
-.proud-of-this-css {
-  color: papayawhip;
+.links:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: black;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
 }
 ```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
-```
 
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
+### Continued Development
 
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+I want to keep improving:
 
-### Continued development
+- Responsive design techniques using `clamp()` and `fluid typography`  
+- Accessibility features like keyboard navigation and focus outlines  
+- Semantic roles and ARIA labels for better screen reader support  
+- Layouts using CSS Grid and advanced media queries
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+### Useful Resources
 
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+- [Frontend Mentor Community](https://www.frontendmentor.io/community) – Great for feedback and peer learning  
+- [CSS Tricks – Flexbox Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) – Helped me refine layout logic  
+- [MDN Web Docs](https://developer.mozilla.org/) – My go-to for syntax and browser behavior
 
-### Useful resources
+---
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+## 👤 Author
 
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+- Twitter – [@veeru_rp](https://x.com/veeru_rp)  
+- Frontend Mentor – [@veeru_rp](https://www.frontendmentor.io/profile/Veereshp984)
 
-## Author
+---
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+## 🙌 Acknowledgments
 
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
+Thanks to the Frontend Mentor community for the challenge and inspiration. I also appreciate the feedback I received from peers — it helped me spot layout issues and improve responsiveness.
 
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
